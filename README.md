@@ -1,16 +1,48 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**rabinaaron70-tech/rabinaaron70-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Replace with your formal photo after uploading it to this repository (e.g., photo.jpg) -->
+<img src="photo.jpg" alt="Aaron Domingo T. Rabina" width="180" style="border-radius: 50%;" />
 
-Here are some ideas to get you started:
+# Aaron Domingo T. Rabina
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**BS Information Technology Student | Database Enthusiast | Aspiring Developer**
+
+</div>
+
+---
+
+## 👋 About Me
+
+I am Aaron Domingo T. Rabina, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
+
+---
+
+## 🎓 Education
+
+**BS Information Technology**
+New Era University
+2025 – Present
+
+---
+
+## 📜 Certifications
+
+- [Oracle AI Database Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=32DB2F0448E0610750F17028CFCC0C60AE8B213707C303A1D4205F28107D3E29)
+- [Oracle Cloud Infrastructure (OCI) AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=8ABD9A18FA55D9BDA23DD32505A7B99D093796052DCE766CCAFC21BC25BDEFEF)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/1906cd10ddb84e2e96248933d1823ad0)
+
+---
+
+## 🛠️ Skill Sets
+
+| Category | Skills |
+|---|---|
+| **Programming** | Java, JavaScript |
+| **Databases** | IBM Db2 Cloud |
+| **Tools** | Lucidchart, Jaspersoft Studio, Eclipse, HTML |
+
+---
+
+## 📬 You May Reach Me At
+
+- **Email:** [rabinaaron70@gmail.com](mailto:rabinaaron70@gmail.com)
